@@ -1,5 +1,4 @@
-# SuperTranscript
-## Masters of Bioinformatics research project
+# SuperTranscript ## Masters of Bioinformatics research project
 
 The object of this research project is to construct a SuperTranscript using only a set of transcripts from a given gene with out using a reference genome. 
 
