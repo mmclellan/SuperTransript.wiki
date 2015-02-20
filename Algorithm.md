@@ -1,8 +1,8 @@
-Algorithm
+## Algorithm
 
 As this project consists of multiple steps, this section will outline the approach to each section.
 
-BLAT output parsing
+## BLAT output parsing
 
 BLAT outputs a .psl file with each line describing the alignment of two transcripts. BLAT returns "blocks", regions that align that BLAT believe to be exons. Important information from the .psl file include the the size of the aligned section; the size of the transcripts; the number of blocks that align and the starting point of the blocks in each transcript.
 
@@ -10,7 +10,7 @@ Example of BLAT .psl file
 
 Using the information on the blocks given by BLAT the sequences for each block is then found from the original .fasta file that contained the transcript sequences.
 
-Graph Construction
+## Graph Construction
 
 As each block sequence is produced it is passed to the function that builds the graph. For graph construction the library iGraph is used. iGraph has functions for creating graph objects. As the graph object is quite slow to iterate over and search, a hash table is also created to store which vertices have already been added to the graph.
 
